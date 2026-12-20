@@ -1,0 +1,6 @@
+{
+  "name": "Pra Quadra",
+  "description": "Leilão de jogadores de basquete em tempo real para montar o seu cinco com até 5 amigos, escolher táticas e disputar a Grande Final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
